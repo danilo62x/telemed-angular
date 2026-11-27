@@ -1,0 +1,413 @@
+{
+  "brand": "TeleConsulta",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "theme": "Theme",
+    "language": "Language",
+    "back": "Back",
+    "view": "View",
+    "viewAll": "View all",
+    "showing": "Showing {{from}}–{{to}} of {{total}}"
+  },
+  "nav": {
+    "specialties": "Specialties",
+    "doctors": "Doctors",
+    "how": "How it works",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "bookConsult": "Book a teleconsult",
+    "dashboard": "Dashboard"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Telemedicine with digital prescriptions",
+      "title": "Consult from anywhere, by video",
+      "subtitle": "Talk to doctors over video in minutes, join the waiting room and receive your digital prescription — all without leaving home.",
+      "ctaPrimary": "Book a teleconsult",
+      "ctaSecondary": "How it works",
+      "note": "Secure, encrypted video consultations."
+    },
+    "stats": {
+      "specialties": "Specialties",
+      "doctors": "Doctors online",
+      "consults": "Teleconsultations",
+      "rating": "Rating"
+    },
+    "specialties": {
+      "title": "Available specialties",
+      "subtitle": "Qualified professionals ready to see you by video.",
+      "viewAll": "View all specialties"
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "From picking a doctor to the consultation in three steps.",
+      "steps": {
+        "s1": { "title": "Choose the specialty", "desc": "Select the area and the right doctor for your case." },
+        "s2": { "title": "Book the teleconsult", "desc": "Pick the best time or join the queue to be seen now." },
+        "s3": { "title": "Consult by video", "desc": "Talk to the doctor on a video call and get your digital prescription." }
+      }
+    },
+    "doctors": {
+      "title": "Doctors online now",
+      "subtitle": "A team available for real-time teleconsultation."
+    },
+    "testimonials": {
+      "title": "What our patients say",
+      "t1": "I spoke to a doctor in minutes, without leaving home. The prescription arrived right in the app.",
+      "t2": "Managing my diabetes got much simpler with follow-up teleconsultations.",
+      "t3": "Fast service, an attentive doctor, and the video call worked perfectly."
+    },
+    "cta": {
+      "title": "Ready for your teleconsult?",
+      "subtitle": "Sign up and talk to a doctor by video right now.",
+      "button": "Book a teleconsult"
+    },
+    "contactInfo": {
+      "address": "Av. Paulista, 1500 — São Paulo, BR",
+      "phone": "+55 11 4000-3000",
+      "hours": "24/7 video support"
+    },
+    "footer": {
+      "tagline": "Video teleconsultation platform with waiting room and digital prescriptions.",
+      "navTitle": "Navigation",
+      "accessTitle": "Access",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "docs": "Documentation",
+      "help": "Help"
+    }
+  },
+  "how": {
+    "title": "How teleconsultation works",
+    "intro": "Medical care by video, from the comfort of your home, in just a few steps.",
+    "step": "Step {{n}}",
+    "featuresTitle": "Why use TeleConsulta",
+    "features": {
+      "f1": { "title": "From anywhere", "desc": "Consult from your computer or phone, wherever you are." },
+      "f2": { "title": "Secure & private", "desc": "Encrypted video calls and protected data." },
+      "f3": { "title": "Digital prescription", "desc": "Receive prescriptions with a validation code right in the app." },
+      "f4": { "title": "No long waits", "desc": "Join the queue and get seen in minutes." }
+    },
+    "ctaTitle": "Start your first teleconsult",
+    "ctaButton": "Book now"
+  },
+  "about": {
+    "title": "About TeleConsulta",
+    "intro": "We bring medical care to you, with accessible, secure and humane video teleconsultations.",
+    "missionTitle": "Mission",
+    "mission": "Broaden access to healthcare with quality teleconsultations, wherever and whenever patients need them.",
+    "visionTitle": "Vision",
+    "vision": "To be the leading telemedicine platform, uniting technology and the doctor-patient relationship.",
+    "valuesTitle": "Our values",
+    "values": {
+      "access": { "title": "Access", "desc": "Healthcare within everyone's reach, by video, anywhere." },
+      "safety": { "title": "Safety", "desc": "Encrypted video calls and protected data." },
+      "expertise": { "title": "Excellence", "desc": "Qualified doctors and continuous training." },
+      "agility": { "title": "Agility", "desc": "Fast service, with no in-person queues." }
+    },
+    "ctaTitle": "Let's care for your health by video",
+    "ctaButton": "Get in touch"
+  },
+  "specialties": {
+    "title": "Specialties",
+    "subtitle": "Find the right care for a video consultation.",
+    "doctorCount": "{{count}} doctors",
+    "items": {
+      "general": { "name": "General Practice", "desc": "Comprehensive care, guidance and prescription renewals by video." },
+      "cardiology": { "name": "Cardiology", "desc": "Remote monitoring of blood pressure, arrhythmias and heart health." },
+      "pediatrics": { "name": "Pediatrics", "desc": "Guidance and follow-up of children's health by video." },
+      "dermatology": { "name": "Dermatology", "desc": "Assessment of skin lesions and dermatology follow-up online." },
+      "psychiatry": { "name": "Psychiatry", "desc": "Care for anxiety, depression and mental health by video." },
+      "nutrition": { "name": "Nutrition", "desc": "Meal plans and remote nutritional follow-up." },
+      "endocrinology": { "name": "Endocrinology", "desc": "Diabetes, thyroid and hormonal disorders with online follow-up." },
+      "gynecology": { "name": "Gynecology", "desc": "Women's health, guidance and follow-up by video." }
+    }
+  },
+  "doctors": {
+    "title": "Doctors",
+    "subtitle": "Professionals available for video teleconsultation.",
+    "all": "All",
+    "online": "Online now",
+    "offline": "Unavailable",
+    "onlineOnly": "Online now only",
+    "consult": "Consult",
+    "schedule": "Schedule"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Questions about teleconsultations, scheduling or payments? We answer fast.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent! We'll get back to you soon.",
+      "errors": {
+        "name": "Enter your name",
+        "email": "Invalid email",
+        "subject": "Enter a subject",
+        "message": "Message too short"
+      }
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "addressValue": "Av. Paulista, 1500 — São Paulo, BR",
+      "hours": "Hours",
+      "hoursValue": "24/7 video support"
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Log in to access the doctor dashboard.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Sign up to attend or book teleconsultations.",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Log in",
+    "registerCta": "Create account",
+    "loggingIn": "Logging in...",
+    "registering": "Creating...",
+    "loginSuccess": "Logged in successfully!",
+    "registerSuccess": "Account created! Welcome to TeleConsulta.",
+    "loginError": "Invalid credentials. Please try again.",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email/password works.",
+    "agree": "I agree to the Terms and Privacy Policy",
+    "errors": {
+      "agree": "You must accept the terms"
+    }
+  },
+  "appNav": {
+    "main": "Main",
+    "clinical": "Clinical",
+    "system": "System",
+    "dashboard": "Dashboard",
+    "agenda": "Consultations",
+    "queue": "Waiting room",
+    "patients": "Patients",
+    "prescriptions": "Prescriptions",
+    "settings": "Settings",
+    "logout": "Log out",
+    "searchPlaceholder": "Search patients, consultations...",
+    "collapse": "Collapse",
+    "notifications": "Notifications",
+    "proTitle": "Waiting room",
+    "proDesc": "Patients waiting",
+    "viewQueue": "View queue"
+  },
+  "notifications": {
+    "queueWaiting": "Patient in queue: {{name}}",
+    "consultSoon": "Teleconsult soon: {{name}}",
+    "prescriptionRedeemed": "Prescription validated by: {{name}}"
+  },
+  "consults": {
+    "types": {
+      "video": "Video",
+      "return": "Follow-up"
+    },
+    "statuses": {
+      "scheduled": "Scheduled",
+      "waiting": "In queue",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "kpis": {
+      "consultsToday": "Consults today",
+      "inQueue": "In queue",
+      "avgDuration": "Avg. duration",
+      "revenue": "Monthly revenue"
+    },
+    "consultsTitle": "Teleconsults over time",
+    "bySpecialtyTitle": "By specialty",
+    "upcomingTitle": "Upcoming consults",
+    "queueTitle": "Current queue"
+  },
+  "agenda": {
+    "title": "Consultations",
+    "subtitle": "Teleconsultations for the day and week.",
+    "views": { "today": "Today", "week": "Week" },
+    "searchPlaceholder": "Search patient or reason",
+    "filters": {
+      "allStatuses": "All statuses",
+      "allTypes": "All types"
+    },
+    "start": "Start",
+    "enter": "Enter room",
+    "started": "Teleconsult started",
+    "empty": "No consultations",
+    "emptyDesc": "There are no consultations for the selected period."
+  },
+  "room": {
+    "title": "Teleconsult — {{name}}",
+    "titleGeneric": "Teleconsult room",
+    "notFound": "Consultation not found",
+    "connected": "Connected",
+    "encrypted": "Encrypted",
+    "guest": "Waiting for patient",
+    "patientLabel": "Patient",
+    "you": "You",
+    "camOff": "Camera off",
+    "sharing": "Sharing screen",
+    "reason": "Reason for consultation",
+    "ended": "Teleconsult ended",
+    "controls": {
+      "mic": "Microphone",
+      "cam": "Camera",
+      "share": "Share screen",
+      "end": "End call"
+    },
+    "tabs": {
+      "chat": "Chat",
+      "notes": "Notes",
+      "prescription": "Prescription"
+    },
+    "notesPlaceholder": "Note the progress, plan and guidance from the teleconsult...",
+    "notesSaved": "Draft saved automatically.",
+    "noPrescriptions": "No prescriptions issued in this consult."
+  },
+  "queue": {
+    "title": "Waiting room",
+    "subtitle": "Patients waiting for a video consultation.",
+    "call": "Call",
+    "callNext": "Call next",
+    "calling": "Calling patient...",
+    "priority": "Priority",
+    "empty": "Queue empty",
+    "emptyDesc": "No patients waiting at the moment.",
+    "stats": {
+      "waiting": "Waiting",
+      "avgWait": "Avg. wait",
+      "priority": "Priority"
+    }
+  },
+  "patients": {
+    "title": "Patients",
+    "subtitle": "Search patients and view teleconsultation history.",
+    "searchPlaceholder": "Search by name, email or city",
+    "openHistory": "Open history",
+    "historyTitle": "Patient history",
+    "consultHistory": "Teleconsultation history",
+    "noHistory": "No teleconsultations recorded",
+    "ageYears": "{{count}} years",
+    "sexes": { "male": "Male", "female": "Female" },
+    "columns": {
+      "name": "Patient",
+      "age": "Age",
+      "city": "City",
+      "teleconsults": "Teleconsults",
+      "lastConsult": "Last consult"
+    },
+    "filters": {
+      "allSexes": "All sexes",
+      "allCities": "All cities"
+    }
+  },
+  "prescriptions": {
+    "title": "Prescriptions",
+    "subtitle": "Issued digital prescriptions and new prescription.",
+    "new": "New prescription",
+    "newTitle": "New prescription",
+    "created": "Prescription created successfully",
+    "empty": "No prescriptions",
+    "emptyDesc": "Issued digital prescriptions will appear here.",
+    "searchPlaceholder": "Search by patient, drug or code",
+    "selectPrompt": "Select a prescription",
+    "print": "Print",
+    "addDrug": "Add medication",
+    "drugCount": "{{count}} medications",
+    "forPatient": "New prescription for:",
+    "validationCode": "Validation code",
+    "copyCode": "Copy code",
+    "codeCopied": "Code copied!",
+    "fields": {
+      "drug": "Medication",
+      "dosage": "Dosage",
+      "duration": "Duration",
+      "notes": "Notes",
+      "notesPlaceholder": "Additional guidance for the patient..."
+    },
+    "errors": {
+      "empty": "Add at least one medication"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, care preferences and notifications.",
+    "tabs": {
+      "profile": "Profile",
+      "care": "Care",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "crm": "License",
+      "specialty": "Specialty",
+      "changePhoto": "Change photo",
+      "save": "Save changes",
+      "saved": "Profile updated"
+    },
+    "care": {
+      "acceptingNew": "Accepting new patients",
+      "acceptingNewDesc": "Available to receive patients from the queue.",
+      "autoQueue": "Auto-call next",
+      "autoQueueDesc": "When a consult ends, call the next patient in the queue.",
+      "maxQueue": "Max patients in queue",
+      "saved": "Care preferences saved"
+    },
+    "notifications": {
+      "queue": "Waiting room",
+      "queueDesc": "Notify when a patient joins the queue.",
+      "consults": "Consultations",
+      "consultsDesc": "Reminders of scheduled teleconsultations.",
+      "prescriptions": "Prescriptions",
+      "prescriptionsDesc": "Notify when a prescription is validated.",
+      "email": "Email notifications",
+      "emailDesc": "Receive summaries and alerts by email.",
+      "saved": "Preferences saved"
+    }
+  },
+  "chat": {
+    "empty": "Start the conversation with the patient.",
+    "placeholder": "Type a message...",
+    "send": "Send"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or has moved.",
+    "home": "Back home",
+    "dashboard": "Go to dashboard"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience and analyze traffic.",
+    "policy": "Privacy Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

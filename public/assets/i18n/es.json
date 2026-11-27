@@ -1,0 +1,413 @@
+{
+  "brand": "TeleConsulta",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "loading": "Cargando...",
+    "theme": "Tema",
+    "language": "Idioma",
+    "back": "Volver",
+    "view": "Ver",
+    "viewAll": "Ver todo",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}"
+  },
+  "nav": {
+    "specialties": "Especialidades",
+    "doctors": "Médicos",
+    "how": "Cómo funciona",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "bookConsult": "Agendar teleconsulta",
+    "dashboard": "Panel"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Telemedicina con receta digital",
+      "title": "Consulta desde donde estés, por video",
+      "subtitle": "Habla con médicos por videollamada en minutos, entra en la sala de espera y recibe tu receta digital — todo sin salir de casa.",
+      "ctaPrimary": "Agendar teleconsulta",
+      "ctaSecondary": "Cómo funciona",
+      "note": "Videoconsultas seguras y cifradas."
+    },
+    "stats": {
+      "specialties": "Especialidades",
+      "doctors": "Médicos en línea",
+      "consults": "Teleconsultas",
+      "rating": "Valoración"
+    },
+    "specialties": {
+      "title": "Especialidades disponibles",
+      "subtitle": "Profesionales calificados listos para atenderte por video.",
+      "viewAll": "Ver todas las especialidades"
+    },
+    "how": {
+      "title": "Cómo funciona",
+      "subtitle": "De elegir al médico a la consulta en tres pasos.",
+      "steps": {
+        "s1": { "title": "Elige la especialidad", "desc": "Selecciona el área y el médico ideal para tu caso." },
+        "s2": { "title": "Agenda la teleconsulta", "desc": "Elige el mejor horario o entra en la fila para ser atendido ahora." },
+        "s3": { "title": "Consulta por video", "desc": "Habla con el médico por videollamada y recibe tu receta digital." }
+      }
+    },
+    "doctors": {
+      "title": "Médicos en línea ahora",
+      "subtitle": "Un equipo disponible para teleconsulta en tiempo real."
+    },
+    "testimonials": {
+      "title": "Lo que dicen nuestros pacientes",
+      "t1": "Hablé con un médico en minutos, sin salir de casa. La receta llegó directo a la app.",
+      "t2": "El seguimiento de mi diabetes se volvió mucho más simple con las teleconsultas de control.",
+      "t3": "Atención rápida, médica atenta y la videollamada funcionó perfectamente."
+    },
+    "cta": {
+      "title": "¿Listo para tu teleconsulta?",
+      "subtitle": "Regístrate y habla con un médico por video ahora mismo.",
+      "button": "Agendar teleconsulta"
+    },
+    "contactInfo": {
+      "address": "Av. Paulista, 1500 — São Paulo, BR",
+      "phone": "+55 11 4000-3000",
+      "hours": "Atención por video 24h"
+    },
+    "footer": {
+      "tagline": "Plataforma de teleconsulta por video con sala de espera y receta digital.",
+      "navTitle": "Navegación",
+      "accessTitle": "Acceso",
+      "rights": "Todos los derechos reservados.",
+      "privacy": "Privacidad",
+      "docs": "Documentación",
+      "help": "Ayuda"
+    }
+  },
+  "how": {
+    "title": "Cómo funciona la teleconsulta",
+    "intro": "Atención médica por video, desde la comodidad de tu casa, en pocos pasos.",
+    "step": "Paso {{n}}",
+    "featuresTitle": "Por qué usar TeleConsulta",
+    "features": {
+      "f1": { "title": "Desde cualquier lugar", "desc": "Consulta desde tu computadora o móvil, donde estés." },
+      "f2": { "title": "Seguro y privado", "desc": "Videollamadas cifradas y datos protegidos." },
+      "f3": { "title": "Receta digital", "desc": "Recibe recetas con código de validación directo en la app." },
+      "f4": { "title": "Sin esperas largas", "desc": "Entra en la fila y sé atendido en minutos." }
+    },
+    "ctaTitle": "Comienza tu primera teleconsulta",
+    "ctaButton": "Agendar ahora"
+  },
+  "about": {
+    "title": "Acerca de TeleConsulta",
+    "intro": "Llevamos el cuidado médico hasta ti, con teleconsultas por video accesibles, seguras y humanas.",
+    "missionTitle": "Misión",
+    "mission": "Ampliar el acceso a la salud con teleconsultas de calidad, donde y cuando el paciente lo necesite.",
+    "visionTitle": "Visión",
+    "vision": "Ser la principal plataforma de telemedicina, uniendo tecnología y la relación médico-paciente.",
+    "valuesTitle": "Nuestros valores",
+    "values": {
+      "access": { "title": "Acceso", "desc": "Salud al alcance de todos, por video, en cualquier lugar." },
+      "safety": { "title": "Seguridad", "desc": "Videollamadas cifradas y datos protegidos." },
+      "expertise": { "title": "Excelencia", "desc": "Médicos calificados y formación continua." },
+      "agility": { "title": "Agilidad", "desc": "Atención rápida, sin filas presenciales." }
+    },
+    "ctaTitle": "Cuidemos tu salud por video",
+    "ctaButton": "Contáctanos"
+  },
+  "specialties": {
+    "title": "Especialidades",
+    "subtitle": "Encuentra el cuidado adecuado para una consulta por video.",
+    "doctorCount": "{{count}} médicos",
+    "items": {
+      "general": { "name": "Medicina General", "desc": "Atención integral, orientación y renovación de recetas por video." },
+      "cardiology": { "name": "Cardiología", "desc": "Seguimiento remoto de presión, arritmias y salud del corazón." },
+      "pediatrics": { "name": "Pediatría", "desc": "Orientación y seguimiento de la salud infantil por video." },
+      "dermatology": { "name": "Dermatología", "desc": "Evaluación de lesiones de piel y seguimiento dermatológico en línea." },
+      "psychiatry": { "name": "Psiquiatría", "desc": "Atención de ansiedad, depresión y salud mental por video." },
+      "nutrition": { "name": "Nutrición", "desc": "Planes alimentarios y seguimiento nutricional remoto." },
+      "endocrinology": { "name": "Endocrinología", "desc": "Diabetes, tiroides y trastornos hormonales con seguimiento en línea." },
+      "gynecology": { "name": "Ginecología", "desc": "Salud de la mujer, orientación y seguimiento por video." }
+    }
+  },
+  "doctors": {
+    "title": "Médicos",
+    "subtitle": "Profesionales disponibles para teleconsulta por video.",
+    "all": "Todos",
+    "online": "En línea ahora",
+    "offline": "No disponible",
+    "onlineOnly": "Solo en línea ahora",
+    "consult": "Consultar",
+    "schedule": "Agendar"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Dudas sobre teleconsultas, agendamientos o pagos? Respondemos rápido.",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado! Te responderemos pronto.",
+      "errors": {
+        "name": "Ingresa tu nombre",
+        "email": "Correo inválido",
+        "subject": "Ingresa un asunto",
+        "message": "Mensaje demasiado corto"
+      }
+    },
+    "info": {
+      "email": "Correo",
+      "phone": "Teléfono",
+      "address": "Dirección",
+      "addressValue": "Av. Paulista, 1500 — São Paulo, BR",
+      "hours": "Horario",
+      "hoursValue": "Atención por video 24h"
+    }
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Entra para acceder al panel del médico.",
+    "registerTitle": "Crea tu cuenta",
+    "registerSubtitle": "Regístrate para atender o agendar teleconsultas.",
+    "name": "Nombre completo",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste la contraseña?",
+    "loginCta": "Entrar",
+    "registerCta": "Crear cuenta",
+    "loggingIn": "Entrando...",
+    "registering": "Creando...",
+    "loginSuccess": "¡Sesión iniciada con éxito!",
+    "registerSuccess": "¡Cuenta creada! Bienvenido a TeleConsulta.",
+    "loginError": "Credenciales inválidas. Inténtalo de nuevo.",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "demoTitle": "Cuenta demo",
+    "demoHint": "Cualquier correo/contraseña funciona.",
+    "agree": "Acepto los Términos y la Política de Privacidad",
+    "errors": {
+      "agree": "Debes aceptar los términos"
+    }
+  },
+  "appNav": {
+    "main": "Principal",
+    "clinical": "Clínico",
+    "system": "Sistema",
+    "dashboard": "Panel",
+    "agenda": "Consultas",
+    "queue": "Sala de espera",
+    "patients": "Pacientes",
+    "prescriptions": "Recetas",
+    "settings": "Configuración",
+    "logout": "Salir",
+    "searchPlaceholder": "Buscar pacientes, consultas...",
+    "collapse": "Contraer",
+    "notifications": "Notificaciones",
+    "proTitle": "Sala de espera",
+    "proDesc": "Pacientes esperando",
+    "viewQueue": "Ver fila"
+  },
+  "notifications": {
+    "queueWaiting": "Paciente en fila: {{name}}",
+    "consultSoon": "Teleconsulta pronto: {{name}}",
+    "prescriptionRedeemed": "Receta validada por: {{name}}"
+  },
+  "consults": {
+    "types": {
+      "video": "Video",
+      "return": "Control"
+    },
+    "statuses": {
+      "scheduled": "Agendada",
+      "waiting": "En fila",
+      "in_progress": "En atención",
+      "completed": "Completada",
+      "cancelled": "Cancelada"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Bienvenido(a), {{name}}",
+    "kpis": {
+      "consultsToday": "Consultas hoy",
+      "inQueue": "En fila",
+      "avgDuration": "Tiempo promedio",
+      "revenue": "Facturación del mes"
+    },
+    "consultsTitle": "Teleconsultas por período",
+    "bySpecialtyTitle": "Por especialidad",
+    "upcomingTitle": "Próximas consultas",
+    "queueTitle": "Fila actual"
+  },
+  "agenda": {
+    "title": "Consultas",
+    "subtitle": "Teleconsultas del día y de la semana.",
+    "views": { "today": "Hoy", "week": "Semana" },
+    "searchPlaceholder": "Buscar paciente o motivo",
+    "filters": {
+      "allStatuses": "Todos los estados",
+      "allTypes": "Todos los tipos"
+    },
+    "start": "Iniciar",
+    "enter": "Entrar a la sala",
+    "started": "Teleconsulta iniciada",
+    "empty": "Sin consultas",
+    "emptyDesc": "No hay consultas para el período seleccionado."
+  },
+  "room": {
+    "title": "Teleconsulta — {{name}}",
+    "titleGeneric": "Sala de teleconsulta",
+    "notFound": "Consulta no encontrada",
+    "connected": "Conectado",
+    "encrypted": "Cifrado",
+    "guest": "Esperando al paciente",
+    "patientLabel": "Paciente",
+    "you": "Tú",
+    "camOff": "Cámara apagada",
+    "sharing": "Compartiendo pantalla",
+    "reason": "Motivo de la consulta",
+    "ended": "Teleconsulta finalizada",
+    "controls": {
+      "mic": "Micrófono",
+      "cam": "Cámara",
+      "share": "Compartir pantalla",
+      "end": "Finalizar"
+    },
+    "tabs": {
+      "chat": "Chat",
+      "notes": "Notas",
+      "prescription": "Receta"
+    },
+    "notesPlaceholder": "Anota la evolución, conducta y orientaciones de la teleconsulta...",
+    "notesSaved": "Borrador guardado automáticamente.",
+    "noPrescriptions": "No se emitieron recetas en esta consulta."
+  },
+  "queue": {
+    "title": "Sala de espera",
+    "subtitle": "Pacientes esperando atención por video.",
+    "call": "Llamar",
+    "callNext": "Llamar al siguiente",
+    "calling": "Llamando al paciente...",
+    "priority": "Prioridad",
+    "empty": "Fila vacía",
+    "emptyDesc": "No hay pacientes esperando en este momento.",
+    "stats": {
+      "waiting": "Esperando",
+      "avgWait": "Espera promedio",
+      "priority": "Prioritarios"
+    }
+  },
+  "patients": {
+    "title": "Pacientes",
+    "subtitle": "Busca pacientes y consulta el historial de teleconsultas.",
+    "searchPlaceholder": "Buscar por nombre, correo o ciudad",
+    "openHistory": "Abrir historial",
+    "historyTitle": "Historial del paciente",
+    "consultHistory": "Historial de teleconsultas",
+    "noHistory": "Ninguna teleconsulta registrada",
+    "ageYears": "{{count}} años",
+    "sexes": { "male": "Masculino", "female": "Femenino" },
+    "columns": {
+      "name": "Paciente",
+      "age": "Edad",
+      "city": "Ciudad",
+      "teleconsults": "Teleconsultas",
+      "lastConsult": "Última consulta"
+    },
+    "filters": {
+      "allSexes": "Todos los sexos",
+      "allCities": "Todas las ciudades"
+    }
+  },
+  "prescriptions": {
+    "title": "Recetas",
+    "subtitle": "Recetas digitales emitidas y nueva receta.",
+    "new": "Nueva receta",
+    "newTitle": "Nueva receta",
+    "created": "Receta creada con éxito",
+    "empty": "Sin recetas",
+    "emptyDesc": "Las recetas digitales emitidas aparecerán aquí.",
+    "searchPlaceholder": "Buscar por paciente, medicamento o código",
+    "selectPrompt": "Selecciona una receta",
+    "print": "Imprimir",
+    "addDrug": "Agregar medicamento",
+    "drugCount": "{{count}} medicamentos",
+    "forPatient": "Nueva receta para:",
+    "validationCode": "Código de validación",
+    "copyCode": "Copiar código",
+    "codeCopied": "¡Código copiado!",
+    "fields": {
+      "drug": "Medicamento",
+      "dosage": "Posología",
+      "duration": "Duración",
+      "notes": "Observaciones",
+      "notesPlaceholder": "Orientaciones adicionales para el paciente..."
+    },
+    "errors": {
+      "empty": "Agrega al menos un medicamento"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu perfil, la atención y las notificaciones.",
+    "tabs": {
+      "profile": "Perfil",
+      "care": "Atención",
+      "notifications": "Notificaciones"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "crm": "Matrícula",
+      "specialty": "Especialidad",
+      "changePhoto": "Cambiar foto",
+      "save": "Guardar cambios",
+      "saved": "Perfil actualizado"
+    },
+    "care": {
+      "acceptingNew": "Aceptando nuevos pacientes",
+      "acceptingNewDesc": "Disponible para recibir pacientes de la fila.",
+      "autoQueue": "Llamar al siguiente automáticamente",
+      "autoQueueDesc": "Al finalizar una consulta, llamar al siguiente de la fila.",
+      "maxQueue": "Límite de pacientes en fila",
+      "saved": "Preferencias de atención guardadas"
+    },
+    "notifications": {
+      "queue": "Sala de espera",
+      "queueDesc": "Avisar cuando un paciente entre en la fila.",
+      "consults": "Consultas",
+      "consultsDesc": "Recordatorios de teleconsultas agendadas.",
+      "prescriptions": "Recetas",
+      "prescriptionsDesc": "Notificar cuando una receta sea validada.",
+      "email": "Notificaciones por correo",
+      "emailDesc": "Recibe resúmenes y alertas en tu correo.",
+      "saved": "Preferencias guardadas"
+    }
+  },
+  "chat": {
+    "empty": "Inicia la conversación con el paciente.",
+    "placeholder": "Escribe un mensaje...",
+    "send": "Enviar"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o fue movida.",
+    "home": "Volver al inicio",
+    "dashboard": "Ir al panel"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia y analizar el tráfico.",
+    "policy": "Política de Privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  }
+}
